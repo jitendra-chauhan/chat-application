@@ -24,6 +24,7 @@
     "joi-oid": "^1.1.2",
     "jsonwebtoken": "^9.0.2",
     "mongodb": "^6.3.0",
+    "node-fetch": "^3.3.2",
     "redis": "^4.6.12",
     "socket.io": "^4.7.2"
   }
